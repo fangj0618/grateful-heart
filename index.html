@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>感恩的💖</title><meta name="robots" content="noindex">
+<meta name="theme-color" content="#FBF2E6" media="(prefers-color-scheme:light)"><meta name="theme-color" content="#2A211B" media="(prefers-color-scheme:dark)">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="感恩的💖"><meta name="apple-mobile-web-app-status-bar-style" content="default">
+<link rel="manifest" href="manifest.json"><link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="icon-180.png">
+<style>
+:root{color-scheme:light dark;--bg:#FBF2E6;--card:#FFFBF5;--ink:#4A3527;--mid:#80634E;--line:#EBDCC8;--acc:#A9572A;--on:#FFF9F1;--soft:#F6E3CC}
+@media(prefers-color-scheme:dark){:root{--bg:#2A211B;--card:#372C24;--ink:#F7EADB;--mid:#CDB49D;--line:#4F4034;--acc:#F0AE7C;--on:#33231A;--soft:#4A392D}}
+*{box-sizing:border-box}[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 -apple-system,"PingFang TC","Noto Sans TC",sans-serif;-webkit-tap-highlight-color:transparent}
+button,textarea,input{font:inherit;color:inherit}button{border:0;background:none;padding:0;cursor:pointer;touch-action:manipulation}
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+main{max-width:500px;margin:auto;padding:calc(20px + env(safe-area-inset-top)) 20px calc(110px + env(safe-area-inset-bottom))}
+h1{font-size:28px;line-height:1.3;margin:0}h2{font-size:18px;margin:0}p{margin:0}.dim{color:var(--mid);font-size:15px}
+.top{display:flex;justify-content:space-between;align-items:baseline;gap:12px}
+.slots{display:flex;justify-content:space-between;gap:6px;margin:20px 0 8px}
+.slots span{flex:1;max-width:68px}.slots svg{width:100%;display:block;filter:grayscale(1);opacity:.24}.slots .on svg{filter:none;opacity:1}
+.slots .new svg{animation:pop .55s cubic-bezier(.3,1.6,.5,1)}@keyframes pop{0%{transform:scale(.2) rotate(-25deg)}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:18px;margin-top:18px}
+textarea{display:block;width:100%;border:0;background:none;resize:none;outline:0;padding:0;font-size:20px;line-height:1.55;min-height:93px;color:var(--ink)}
+textarea::placeholder{color:var(--mid);opacity:1}.card:focus-within{border-color:var(--acc)}
+#ask{font-weight:600;color:var(--acc);margin-bottom:10px;overflow-wrap:anywhere}
+.row{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:12px}
+.go{background:var(--acc);color:var(--on);font-weight:700;border-radius:99px;padding:11px 24px;min-height:48px}
+.txt{color:var(--acc);font-weight:600;min-height:44px}
+.memo{background:var(--soft);border-radius:22px;padding:18px;margin-top:18px}.memo q{display:block;quotes:"「" "」";font-size:19px;font-weight:600;margin:4px 0;overflow-wrap:anywhere}
+.sec{margin-top:28px}.list{list-style:none;margin:6px 0 0;padding:0}
+.list button{display:flex;gap:12px;width:100%;text-align:left;padding:11px 0;border-bottom:1px solid var(--line);align-items:flex-start}
+.list li:last-child button{border:0}.list svg{width:26px;flex:none;margin-top:1px}.list b{font-weight:400;flex:1;white-space:pre-wrap;overflow-wrap:anywhere;min-width:0}.list i{font-style:normal;color:var(--mid);font-size:14px;line-height:27px;flex:none}
+.wk{display:flex;justify-content:space-between;align-items:center;gap:10px}
+nav{position:fixed;inset:auto 0 0;background:var(--card);border-top:1px solid var(--line);padding:8px 20px calc(8px + env(safe-area-inset-bottom))}
+nav div{max-width:460px;margin:auto;display:flex;gap:10px}nav button{flex:1;min-height:48px;border-radius:16px;font-weight:600;color:var(--mid)}nav [aria-current]{background:var(--soft);color:var(--ink)}
+#toast{position:fixed;left:50%;bottom:calc(84px + env(safe-area-inset-bottom));transform:translateX(-50%);background:var(--ink);color:var(--bg);border-radius:99px;padding:8px 20px;display:flex;gap:16px;align-items:center;white-space:nowrap;min-height:48px;z-index:5}#toast button{font-weight:700;text-decoration:underline;min-height:32px}
+dialog{border:0;border-radius:24px;background:var(--card);color:var(--ink);padding:24px;width:min(90vw,430px)}dialog::backdrop{background:#2A1B10aa}
+dialog label{display:block;font-size:15px;color:var(--mid);margin-top:12px}input[type=date]{display:block;width:100%;min-height:48px;border:1px solid var(--line);border-radius:14px;padding:8px 12px;background:var(--bg);-webkit-appearance:none;appearance:none}
+#ed textarea{border:1px solid var(--line);border-radius:14px;padding:12px;background:var(--bg);font-size:18px}
+#yay{text-align:center;overflow:hidden}.bunch{display:flex;justify-content:center;margin:8px 0 14px}.bunch svg{width:62px;margin:0 -5px;animation:pop .6s cubic-bezier(.3,1.6,.5,1) backwards}
+.bunch svg:nth-child(even){margin-top:-14px}.bunch svg:nth-child(2){animation-delay:.1s}.bunch svg:nth-child(3){animation-delay:.2s}.bunch svg:nth-child(4){animation-delay:.3s}.bunch svg:nth-child(5){animation-delay:.4s}
+#yc{background:var(--soft);color:var(--ink);font-size:18px}
+.fj{text-align:center;font:italic 15px Georgia,serif;color:var(--mid);margin-top:28px}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style></head><body>
+<main id="home">
+ <div class="top"><h1>感恩的💖</h1><p class="dim" id="range"></p></div>
+ <div class="slots" id="slots" role="img"></div><p class="dim" id="prog"></p>
+ <div class="card"><p id="ask" role="status" hidden></p><textarea id="t" maxlength="300" rows="3" aria-label="今天想謝謝什麼" placeholder="今天想謝謝什麼？"></textarea>
+  <div class="row"><button class="txt" id="idea">給我靈感</button><button class="go" id="save">記下來</button></div></div>
+ <div class="memo" id="memo" hidden><p class="dim" id="mw"></p><q id="mq"></q><button class="txt" id="mn">再看一句</button></div>
+ <div class="sec" id="now" hidden><h2>這週寫下的</h2><ul class="list" id="wl"></ul></div>
+</main>
+<main id="past" hidden>
+ <h1>回顧</h1><p class="dim" id="sum"></p><div id="weeks"></div><button class="txt" id="more" hidden>看更早的</button>
+ <div class="card"><h2>備份</h2><p class="dim">內容只存在這支手機。換手機或刪掉圖示前，記得先存一份。</p>
+ <div class="row"><button class="txt" id="res">從備份還原</button><button class="go" id="bak">存備份</button></div><input type="file" id="file" accept=".json,application/json" hidden></div>
+ <p class="fj">Powered by FJ</p>
+</main>
+<nav aria-label="主選單"><div><button data-p="home" aria-current="page">記一句</button><button data-p="past">回顧</button></div></nav>
+<div id="toast" role="status" hidden><span></span><button hidden>復原</button></div>
+<dialog id="ed" aria-label="修改這一句"><h2>修改這一句</h2><label>內容<textarea id="et" maxlength="300" rows="4"></textarea></label><label>日期<input type="date" id="edt"></label>
+ <div class="row"><button class="txt" id="del">刪除</button><span><button class="txt" id="can" style="margin-right:14px">取消</button><button class="go" id="ok">存好</button></span></div></dialog>
+<dialog id="yay" aria-labelledby="yt"><div class="bunch" id="yb"></div><h2 id="yt"></h2><p class="dim" id="yp" style="margin:6px 0 18px"></p><button class="go" id="yc">我真棒👍🏽</button></dialog>
+<script>
+const KEY='grateful-heart-v1',DRAFT='grateful-heart-draft',$=i=>document.getElementById(i),GOAL=5;
+// 圖案：名稱、量詞、圖形
+const face=(x,y,c='#5B3A28')=>`<g fill="none" stroke="${c}" stroke-width="1.8" stroke-linecap="round"><path d="M${x-5} ${y}v.6M${x+5} ${y}v.6" stroke-width="2.8"/><path d="M${x-2.5} ${y+3}q2.5 2.6 5 0"/></g>`;
+const petals=(n,r,d,c)=>Array.from({length:n},(_,i)=>{const a=i*2*Math.PI/n-Math.PI/2;return `<circle cx="${(24+d*Math.cos(a)).toFixed(1)}" cy="${(24+d*Math.sin(a)).toFixed(1)}" r="${r}" fill="${c}"/>`}).join('');
+const ART=[
+['小花','朵',petals(6,8.6,12.5,'#F2A0A8')+'<circle cx="24" cy="24" r="10.5" fill="#FFD98A"/>'+face(24,23)],
+['星星','顆','<path d="M24 5l5.7 11.9 13 1.7-9.5 9 2.4 12.9L24 34.2l-11.6 6.3 2.4-12.9-9.5-9 13-1.7z" fill="#F7C24E" stroke="#F7C24E" stroke-width="5" stroke-linejoin="round"/>'+face(24,24)],
+['愛心','顆','<path d="M24 41C10 32 5 25 5 17.500a10 10 0 0 1 19-4.500 10 10 0 0 1 19 4.500C43 25 38 32 24 41z" fill="#EE7F78"/>'+face(24,22)],
+['幸運草','片','<path d="M25 26q1 11 7 17" fill="none" stroke="#5F9B62" stroke-width="3.500" stroke-linecap="round"/>'+[0,90,180,270].map(a=>`<path transform="rotate(${a+45} 24 23)" d="M24 23c-9-5-11-10-8.500-14.500 2.500-4 7-3 8.500.5 1.500-3.500 6-4.500 8.500-.5C35 13 33 18 24 23z" fill="#83BE7D"/>`).join('')+face(24,22,'#2F5534')],
+['太陽','顆',Array.from({length:8},(_,i)=>`<path transform="rotate(${i*45} 24 24)" d="M24 3.500v5" stroke="#F3A04B" stroke-width="5" stroke-linecap="round"/>`).join('')+'<circle cx="24" cy="24" r="13" fill="#FBC063"/>'+face(24,23)],
+['月亮','個','<path d="M30 5A19.500 19.500 0 1 0 43 31 16 16 0 0 1 30 5z" fill="#F5D27A"/>'+face(18.500,27)],
+['草莓','顆','<path d="M24 44C12 38 6 28 8 19c2-7 9-8 16-6 7-2 14-1 16 6 2 9-4 19-16 25z" fill="#E9635F"/><path d="M24 15c-5 3-10 2-12-2 4-3 8-3 10-2l1-6h3l0 6c3-1 7-1 10 2-2 4-7 5-12 2z" fill="#74AE68"/><path d="M14 23v1M34 23v1M18 34v1M30 34v1M24 38v1" stroke="#FFE3B0" stroke-width="2.200" stroke-linecap="round"/>'+face(24,25,'#5A1F20')],
+['貓掌','個','<g fill="#C99572"><ellipse cx="9.500" cy="22" rx="5" ry="6.500"/><ellipse cx="18.500" cy="12" rx="5" ry="6.800"/><ellipse cx="29.500" cy="12" rx="5" ry="6.800"/><ellipse cx="38.500" cy="22" rx="5" ry="6.500"/><path d="M24 21c7 0 14 9 13 15-1 7-8 6-13 6s-12 1-13-6c-1-6 6-15 13-15z"/></g><path d="M24 27c4 0 7 4 6.500 7-.6 3-4 2.500-6.500 2.500s-5.900.5-6.500-2.500c-.5-3 2.500-7 6.500-7z" fill="#F6C3B5"/>'],
+['蘑菇','朵','<path d="M16 25h16l2 14q0 5-10 5t-10-5z" fill="#FBE6C8"/><path d="M4 26C4 13 13 5 24 5s20 8 20 21q0 3-4 3H8q-4 0-4-3z" fill="#E27D5F"/><g fill="#FFF1DE"><circle cx="15" cy="17" r="3.500"/><circle cx="27" cy="12" r="3"/><circle cx="35" cy="21" r="3.200"/></g>'+face(24,34)],
+['雲朵','朵','<g fill="#9CC7E0"><circle cx="13" cy="28" r="9"/><circle cx="24" cy="20" r="12"/><circle cx="36" cy="27" r="8.500"/><rect x="12" y="25" width="25" height="12" rx="6"/></g>'+face(24,25,'#2F4C61')]
+];
+const svg=k=>'<svg viewBox="0 0 48 48" aria-hidden="true">'+ART[k][2]+'</svg>';
+const IDEAS=['今天吃到什麼好吃的？','今天誰幫了你一個小忙？','有什麼事比想像中順利？','今天哪一刻讓你笑了？','身體哪裡今天很努力？','今天天氣有什麼好的地方？','誰傳了訊息給你？','回家路上看到了什麼？','最近買了什麼覺得很值得？','今天學到什麼小東西？','有誰一直都在，但很少跟他說謝謝？','今天哪一首歌陪了你？','今天有什麼壞事沒有發生？','睡前最期待明天的什麼？','今天你替自己做了什麼？','哪個陌生人對你很好？','家裡哪個東西讓你很舒服？','今天有哪五分鐘很放鬆？','哪一件麻煩事終於結束了？','今天的你，有什麼值得被謝謝？'];
+// 主題：關鍵字、常寫時延伸問、很少寫時提醒問。只在手機裡比對關鍵字
+const THEMES=[
+[/吃|喝|餐|飯|麵|咖啡|蛋糕|甜點|宵夜|點心|好味道|煮|料理|火鍋|水果|奶茶/,['最近還有哪一餐讓你很滿足？','是誰陪你吃了那頓飯？','哪一家店讓你想再去一次？'],['最近有哪一口，好吃到想再來一次？','今天有誰替你準備了吃的喝的？']],
+[/媽|爸|爺爺|奶奶|阿公|阿嬤|外公|外婆|哥哥|姊姊|姐姐|弟弟|妹妹|家人|爸媽|父母/,['跟家人在一起，哪一刻讓你很安心？','家裡有哪件小事，一直有人默默在做？'],['有沒有一件事，想謝謝家人？','家裡哪個習慣，讓你覺得很溫暖？']],
+[/朋友|閨蜜|同學|聊天|聚會|聚餐|女友|男友|老婆|老公|另一半/,['最近誰陪你聊天，讓你心情變好？','身邊的人最近說了哪句話，你很喜歡？'],['最近有誰傳訊息關心你？','有哪個朋友，想到就會笑？']],
+[/工作|上班|下班|加班|同事|老闆|主管|客戶|報告|開會|會議|專案|出差/,['工作上有誰讓事情變簡單了？','最近完成的哪件事，你可以替自己拍拍手？'],['最近工作或手邊的事，哪裡比想像中順利？','有誰跟你一起分擔了事情？']],
+[/身體|運動|跑步|走路|健身|瑜伽|健康|感冒|流汗|散步|爬山/,['身體最近幫你做到了什麼？','動一動之後，哪個感覺最好？'],['最近身體哪裡很努力？','今天有哪一刻，覺得身體很舒服？']],
+[/睡|休息|放鬆|洗澡|熱水澡|午覺|放假|發呆|按摩/,['最近哪一段休息最剛好？','什麼東西讓你睡得更好？'],['最近有哪五分鐘，是完全屬於自己的？','今天什麼時候終於可以放鬆？']],
+[/天氣|太陽|陽光|下雨|雨停|晴|涼爽|風景|天空|夕陽|月亮|彩虹|大海|花開|星空/,['最近的天空，哪一次讓你多看了一眼？','今天的天氣，幫了你什麼忙？'],['最近在外面，看到了什麼好看的？','今天的天氣有什麼好的地方？']],
+[/貓|狗|鳥|兔|寵物|毛孩/,['最近遇到的動物，哪個動作最可愛？','有哪隻小動物，讓你心情變好？'],['最近有沒有遇到可愛的動物？']],
+[/音樂|歌|電影|影集|追劇|看書|讀書|遊戲|展覽|漫畫|演唱會/,['最近哪個作品，讓你想推薦給別人？','哪一首歌或哪一段故事陪了你？'],['最近看到或聽到什麼，讓你覺得很棒？','哪個興趣讓你忘了時間？']],
+[/自己|學會|學到|進步|堅持|努力|勇敢|做到/,['最近的你，哪裡比以前更好了一點？','有哪件事，要謝謝自己沒有放棄？'],['最近你替自己做了什麼？','今天的你，有什麼值得被謝謝？']]
+];
+const SKIP=/過世|去世|離世|往生|走了|離開|告別|喪|葬|想念|懷念|分手|離婚|醫院|手術|生病|癌/,ODD=/吃力|吃驚|吃虧|吃醋/g;
+const KIN=/媽媽|爸爸|爺爺|奶奶|阿公|阿嬤|外公|外婆|哥哥|姊姊|姐姐|弟弟|妹妹|女友|男友|老婆|老公|同事|主管/;
+const rnd=a=>a[Math.floor(Math.random()*a.length)];
+function counts(){const c=THEMES.map(()=>0);[...S.items].sort((a,b)=>b.d.localeCompare(a.d)).slice(0,30).forEach(x=>{const t=x.t.replace(ODD,'');THEMES.forEach((h,i)=>{if(h[0].test(t))c[i]++})});return c}
+const HINT={
+ often(){const c=counts(),top=c.map((n,i)=>[n,i]).filter(x=>x[0]>=3).sort((a,b)=>b[0]-a[0]).slice(0,3);if(!top.length)return null;
+  const p={};S.items.forEach(x=>{const m=x.t.match(KIN);if(m)p[m[0]]=(p[m[0]]||0)+1});const who=Object.keys(p).filter(k=>p[k]>=2&&!S.items.some(x=>x.t.includes(k)&&SKIP.test(x.t)));
+  if(who.length&&Math.random()<.4)return `想到${rnd(who)}，還有哪件事你想說謝謝？`;return rnd(THEMES[rnd(top)[1]][1])},
+ seldom(){const c=counts(),lo=Math.min(...c);if(lo>1)return null;return '換個方向：'+rnd(THEMES[rnd(c.map((n,i)=>i).filter(i=>c[i]===lo))][2])},
+ past(){const o=S.items.filter(x=>num(today())-num(x.d)>=7&&!SKIP.test(x.t));if(!o.length)return null;const x=rnd(o),a=Array.from(x.t.trim().split('\n')[0]),q=a.length>18?a.slice(0,17).join('')+'…':a.join('');
+  return `${ago(x.d)}你謝過「${q}」，`+(/幫|陪|送我|請我|教我|替我|借我/.test(x.t)?'最近還有誰對你這麼好？':'最近有類似的好事嗎？')},
+ base(){return rnd(IDEAS)}};
+let turn=[],seen=[];
+function hint(){let q;for(let i=0;i<30;i++){if(!turn.length)turn=(S.items.length>=10?['often','seldom','past','base']:['base']).sort(()=>Math.random()-.5);q=HINT[turn.pop()]();if(q&&!seen.includes(q))break;q=null}q=q||rnd(IDEAS);seen=[...seen,q].slice(-8);return q}
+const pad=n=>String(n).padStart(2,'0'),ymd=d=>d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate()),today=()=>ymd(new Date());
+const num=s=>{const [y,m,d]=s.split('-').map(Number);return Date.UTC(y,m-1,d)/864e5},str=n=>new Date(n*864e5).toISOString().slice(0,10);
+const wk=s=>Math.floor((num(s)+3)/7),mon=w=>w*7-3,md=s=>{const[,m,d]=s.split('-');return +m+'/'+ +d},span=w=>md(str(mon(w)))+' – '+md(str(mon(w)+6)),dow=s=>'日一二三四五六'[new Date(num(s)*864e5).getUTCDay()];
+const okDate=s=>typeof s==='string'&&/^\d{4}-\d\d-\d\d$/.test(s)&&!isNaN(num(s))&&str(num(s))===s;
+const valid=d=>d&&Number.isInteger(d.seed)&&Array.isArray(d.items)&&d.items.every(x=>x&&typeof x.id==='string'&&okDate(x.d)&&typeof x.t==='string'&&x.t.trim()&&x.t.length<=300);
+// 圖案每輪洗牌一次：十週內不重複，每支手機順序不同
+function perm(c){let s=(S.seed^Math.imul(c+1,2654435761))>>>0;const r=()=>{s=(s+0x6D2B79F5)>>>0;let t=Math.imul(s^s>>>15,1|s);t^=t+Math.imul(t^t>>>7,61|t);return((t^t>>>14)>>>0)/4294967296},a=ART.map((_,i)=>i);for(let i=a.length-1;i>0;i--){const j=Math.floor(r()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+function art(w){const n=ART.length,c=Math.floor(w/n),i=w-c*n,a=perm(c);if(i<2&&a[0]===perm(c-1)[n-1])[a[0],a[1]]=[a[1],a[0]];return a[i]}
+let S,bad=false,shown=8,edit=null,fresh=-1,tm,pick=null;
+try{const r=localStorage.getItem(KEY);if(r){S=JSON.parse(r);if(!valid(S))throw 0}}catch(e){bad=true;S=null}
+if(!S)S={seed:Math.floor(Math.random()*2147483647),items:[]};
+function store(n){if(bad){toast('舊資料讀不出來，請先還原備份');return false}try{localStorage.setItem(KEY,JSON.stringify(n));S=n;return true}catch(e){toast('手機空間不足，沒有存到');return false}}
+if(!bad&&!localStorage.getItem(KEY))store(S);
+function toast(m,undo){const b=$('toast').lastChild;$('toast').firstChild.textContent=m;b.hidden=!undo;b.onclick=()=>{$('toast').hidden=true;undo&&undo()};$('toast').hidden=false;clearTimeout(tm);tm=setTimeout(()=>$('toast').hidden=true,undo?6000:2600)}
+const el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e};
+const of=w=>S.items.filter(x=>wk(x.d)===w);
+function lines(ul,xs,k){ul.replaceChildren(...xs.map(x=>{const l=el('li'),b=el('button');b.innerHTML=svg(k);b.append(el('b','',x.t),el('i','','週'+dow(x.d)));b.onclick=()=>open(x.id);l.append(b);return l}))}
+function ago(d){const n=num(today())-num(d);return n<60?Math.floor(n/7)+' 週前':n<365?Math.floor(n/30)+' 個月前':Math.floor(n/365)+' 年前'}
+function memo(next){const o=S.items.filter(x=>wk(x.d)<wk(today())&&num(today())-num(x.d)>=7);$('memo').hidden=!o.length;if(!o.length)return;let x=o.find(y=>y.id===pick);if(next||!x){const c=o.length>1?o.filter(y=>y.id!==pick):o;x=c[Math.floor(Math.random()*c.length)];pick=x.id}$('mw').textContent=ago(x.d)+'的你，謝過';$('mq').textContent=x.t;$('mn').hidden=o.length<2}
+function draw(){
+ const w=wk(today()),k=art(w),xs=of(w),n=xs.length,[nm,m]=ART[k];
+ $('range').textContent='這週 '+span(w);
+ $('slots').innerHTML=Array.from({length:GOAL},(_,i)=>`<span class="${i<n?'on':''}${i===fresh?' new':''}">${svg(k)}</span>`).join('');fresh=-1;
+ $('slots').setAttribute('aria-label',`這週寫了 ${n} 句，目標 ${GOAL} 句`);
+ $('prog').textContent=!n?`這週是${nm}，寫一句就亮一${m}`:n<GOAL?`亮了 ${n} ${m}${nm}，再 ${GOAL-n} 句就集滿`:n===GOAL?`這週的${nm}集滿了，想到還是可以再寫`:`這週集滿了，還多謝了 ${n-GOAL} 句`;
+ $('now').hidden=!n;lines($('wl'),[...xs].reverse().sort((a,b)=>b.d.localeCompare(a.d)),k);memo();
+ const ws=[...new Set(S.items.map(x=>wk(x.d)))].sort((a,b)=>b-a);
+ $('sum').textContent=S.items.length?`一共謝了 ${S.items.length} 句，集滿 ${ws.filter(v=>of(v).length>=GOAL).length} 週`:'寫下第一句後，會照週次收在這裡。';
+ $('weeks').replaceChildren(...ws.slice(0,shown).map(v=>{const c=el('div','card'),h=el('div','wk'),u=el('ul','list'),y=of(v);h.append(el('h2','',(v===w?'這週 ':'')+span(v)),el('span','dim',y.length>=GOAL?'集滿了':y.length+' 句'));lines(u,[...y].sort((a,b)=>a.d.localeCompare(b.d)),art(v));c.append(h,u);if(str(mon(v)).slice(0,4)!==today().slice(0,4))h.firstChild.textContent=str(mon(v)).slice(0,4)+'/'+span(v);return c}));
+ $('more').hidden=ws.length<=shown}
+$('t').value=localStorage.getItem(DRAFT)||'';
+const grow=()=>{const t=$('t');t.style.height='auto';t.style.height=Math.max(93,t.scrollHeight)+'px'};
+$('t').oninput=()=>{grow();try{localStorage.setItem(DRAFT,$('t').value)}catch(e){}};
+$('save').onclick=()=>{const t=$('t').value.trim();if(!t){$('t').focus();return toast('先寫一句再記下來')}
+ const w=wk(today()),n=of(w).length;if(!store({...S,items:[...S.items,{id:Date.now().toString(36)+Math.random().toString(36).slice(2,6),d:today(),t}]}))return;
+ $('t').value='';localStorage.removeItem(DRAFT);$('t').placeholder='還想謝謝什麼？';$('ask').hidden=true;$('idea').textContent='給我靈感';grow();fresh=n<GOAL?n:-1;draw();const [nm,m]=ART[art(w)];
+ if(n+1===GOAL){$('t').blur();$('yb').innerHTML=svg(art(w)).repeat(GOAL);$('yt').textContent=`五${m}${nm}都亮了`;$('yp').textContent='這週有五件值得謝謝的事，你都記得。';$('yay').showModal()}
+ else toast(n+1<GOAL?`記下來了，第 ${n+1} ${m}${nm}亮了`:'記下來了，又多一件好事')};
+$('idea').onclick=()=>{$('ask').textContent=hint();$('ask').hidden=false;$('idea').textContent='換一個';$('t').placeholder='寫在這裡'};
+$('yc').onclick=()=>$('yay').close();$('mn').onclick=()=>memo(true);$('more').onclick=()=>{shown+=12;draw()};
+function open(id){const x=S.items.find(y=>y.id===id);edit=id;$('et').value=x.t;$('edt').value=x.d;$('edt').max=today();$('ed').showModal()}
+$('can').onclick=()=>$('ed').close();
+$('ok').onclick=()=>{const t=$('et').value.trim(),d=$('edt').value;if(!t)return $('et').focus();if(!okDate(d)||d>today())return $('edt').focus();if(store({...S,items:S.items.map(x=>x.id===edit?{...x,t,d}:x)})){$('ed').close();draw();toast('改好了')}};
+$('del').onclick=()=>{const i=S.items.findIndex(x=>x.id===edit),x=S.items[i];if(!store({...S,items:S.items.filter(y=>y.id!==edit)}))return;$('ed').close();draw();toast('刪掉了',()=>{const a=[...S.items];a.splice(i,0,x);store({...S,items:a})&&draw()})};
+document.querySelectorAll('nav button').forEach(b=>b.onclick=()=>{document.querySelectorAll('nav button').forEach(c=>c===b?c.setAttribute('aria-current','page'):c.removeAttribute('aria-current'));$('home').hidden=b.dataset.p!=='home';$('past').hidden=b.dataset.p!=='past';scrollTo(0,0)});
+$('bak').onclick=async()=>{const f=new File([JSON.stringify({app:'grateful-heart',...S})],'感恩的心備份-'+today()+'.json',{type:'application/json'});if(matchMedia('(pointer:coarse)').matches&&navigator.canShare&&navigator.canShare({files:[f]})){try{await navigator.share({files:[f]})}catch(e){if(e.name!=='AbortError')toast('沒有存成功，再試一次')}return}const a=el('a');a.href=URL.createObjectURL(f);a.download=f.name;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),9e3)};
+$('res').onclick=()=>$('file').click();$('file').onchange=async e=>{const f=e.target.files[0];e.target.value='';if(!f)return;let d;try{d=JSON.parse(await f.text());if(d.app!=='grateful-heart'||!valid(d))throw 0}catch(x){return toast('這不是感恩的💖的備份檔')}
+ if(!confirm(`備份裡有 ${d.items.length} 句，會取代現在的 ${S.items.length} 句。要還原嗎？`))return;bad=false;if(store({seed:d.seed,items:d.items})){pick=null;draw();toast('還原好了')}};
+let last=today();document.addEventListener('visibilitychange',()=>{if(!document.hidden&&last!==today()){last=today();draw()}});
+draw();grow();if(bad)toast('舊資料讀不出來，請先還原備份');
+navigator.storage&&navigator.storage.persist&&navigator.storage.persist().catch(()=>{});
+if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});
+</script></body></html>
